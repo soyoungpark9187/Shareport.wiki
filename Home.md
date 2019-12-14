@@ -1,5 +1,3 @@
-##  Shareport
-
 ## INDEX
 * [Introduction](https://naver.com)
 * [Architecture & Technology](https://naver.com)
