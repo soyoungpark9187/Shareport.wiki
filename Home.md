@@ -3,7 +3,7 @@
 [SharePort](https://shareport-e85b2.firebaseapp.com)
 
 ## INDEX
-* [Introduction](https://github.com/soyoungpark9187/Shareport/wiki/Introduction)
-* [Architecture & Technology](https://github.com/soyoungpark9187/Shareport/wiki/Architecture-&-Technology)
+* [1.Introduction](https://github.com/soyoungpark9187/Shareport/wiki/Introduction)
+* [2.Architecture & Technology](https://github.com/soyoungpark9187/Shareport/wiki/Architecture-&-Technology)
 * [How to use](https://github.com/soyoungpark9187/Shareport/wiki/How-to-use)
 
