@@ -8,6 +8,6 @@
 
 # INDEX
 ## [1. Introduction](https://github.com/soyoungpark9187/Shareport/wiki/1.-Introduction)
-## [2. Architecture & Technology](https://github.com/soyoungpark9187/Shareport/wiki/Architecture-&-Technology)
+## [2. Architecture & Technology](https://github.com/soyoungpark9187/Shareport/wiki/2.-Architecture-&-Technology)
 ## [3. Implementation](https://github.com/soyoungpark9187/Shareport/wiki/3.-Implementation)
 ## [4. PPT](https://github.com/soyoungpark9187/Shareport/wiki/4.-PPT)
