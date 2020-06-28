@@ -4,9 +4,6 @@
 ### Visit Shareport
 [SharePort Website](https://shareport-e85b2.firebaseapp.com)
 
-<br>
-<br>
-
 [Youtube Link](https://www.youtube.com/watch?v=smhkeRFG5wU)
 <br>
 <br>
