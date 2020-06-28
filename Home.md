@@ -4,7 +4,6 @@
 ### Visit Shareport
 [SharePort Website](https://shareport-e85b2.firebaseapp.com)
 
-[Youtube Link](https://www.youtube.com/watch?v=smhkeRFG5wU)
 <br>
 <br>
 
@@ -12,3 +11,4 @@
 ## [1. Introduction](https://github.com/soyoungpark9187/Shareport/wiki/1.-Introduction)
 ## [2. Architecture & Technology](https://github.com/soyoungpark9187/Shareport/wiki/2.-Architecture-&-Technology)
 ## [3. Implementation](https://github.com/soyoungpark9187/Shareport/wiki/3.-Implementation)
+## [4. PPT](https://www.youtube.com/watch?v=smhkeRFG5wU)
